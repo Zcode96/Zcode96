@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,mongodb,postgres,html,css,git,linux,bash" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,mongodb,postgres,html,css,git,bash" />
   </a>
 </p>
 
