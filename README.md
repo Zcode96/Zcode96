@@ -41,6 +41,7 @@ I build web apps that are secure by design, write small defensive security tools
 ### Selected work
 
 **Security**
+- [secure-notes-api](https://github.com/Zcode96/secure-notes-api): notes REST API with JWT auth, bcrypt hashing, input validation and rate limiting (TypeScript, Express)
 - [log-sentinel](https://github.com/Zcode96/log-sentinel): finds SSH brute force, SQL injection, path traversal and scanners in server logs (Python)
 - [header-audit](https://github.com/Zcode96/header-audit): grades a website's HTTP security headers and cookie flags from A to F (TypeScript CLI)
 - [fim-guard](https://github.com/Zcode96/fim-guard): file integrity monitor with an HMAC-signed baseline (Python)
