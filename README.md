@@ -1,19 +1,12 @@
 # Yididiya Abayneh
 
-**Full-stack developer with a security mindset** · Electrical and Computer Engineering (Communication), Addis Ababa University, class of 2027
+**Full-stack developer with a security mindset** · Electrical and Computer Engineering (Communication), Addis Ababa University
 
 I build web apps that are secure by design, write small defensive security tools, and turn communication theory into working code. I'm looking for a full-stack or cybersecurity internship.
 
 [Portfolio](https://profile-yididiya-chi.vercel.app) · [LinkedIn](https://linkedin.com/in/yididiya-abayneh-7b2981288)
 
 ---
-
-### Now
-
-- Writing my B.Sc. thesis: a CNN that classifies digital modulation types (BPSK, QPSK, 8-PSK, 16-QAM) from constellation images in AWGN and Rayleigh fading channels
-- Building security tooling and full-stack projects in TypeScript and Python
-
-### Before
 
 - **Decodelabs**, intern (2026): password strength checks and defensive security scripts
 - **Young Cyber Knights Foundation**, intern (2025): vulnerability assessments through ethical hacking projects
